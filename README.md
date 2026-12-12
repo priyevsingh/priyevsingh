@@ -18,33 +18,33 @@
 <table align="center">
 <tr>
 <td width="50%" align="center" valign="top">
-  <a href="https://apps.apple.com/app/body-vitals-health-widgets/id6760609127">
+  <a href="https://apps.apple.com/app/apple-store/id6760609127?pt=128365839&amp;ct=gh-profile-bv&amp;mt=8">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/tile-body-vitals-dark.jpg">
       <img src="images/tile-body-vitals-light.jpg" alt="Body Vitals app icon on a titanium plate" width="400">
     </picture>
   </a>
-  <br><b>Body Vitals</b><br><sub>Health widgets and daily readiness for iPhone.</sub>
+  <br><b>Body Vitals</b><br><sub>Your readiness score from Apple Health, on your home screen.</sub>
 </td>
 <td width="50%" align="center" valign="top">
-  <a href="https://apps.apple.com/app/repsquad-workout-tracker/id6756504196">
+  <a href="https://apps.apple.com/app/apple-store/id6756504196?pt=128365839&amp;ct=gh-profile-rs&amp;mt=8">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/tile-repsquad-dark.jpg">
       <img src="images/tile-repsquad-light.jpg" alt="RepSquad app icon on a titanium plate" width="400">
     </picture>
   </a>
-  <br><b>RepSquad</b><br><sub>A workout tracker that counts your reps.</sub>
+  <br><b>RepSquad</b><br><sub>Counts every rep with your camera and grades your form.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-  <a href="https://apps.apple.com/app/presence-appearance-aura-ai/id6761987763">
+  <a href="https://apps.apple.com/app/apple-store/id6761987763?pt=128365839&amp;ct=gh-profile-pr&amp;mt=8">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/tile-presence-dark.jpg">
       <img src="images/tile-presence-light.jpg" alt="Presence app icon on a titanium plate" width="400">
     </picture>
   </a>
-  <br><b>Presence</b><br><sub>Rates your style and appearance.</sub>
+  <br><b>Presence</b><br><sub>How you show up: first impression, aura and grooming scores.</sub>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/priyevsingh/hmunmawi">
